@@ -1,0 +1,26 @@
+# Optional generated base and external providers
+Use only when complex shape benefits from a learned 3D starting point and the required service/hardware is available. This is an optional route; native Blender construction remains available.
+
+The reviewed [BlenderXAlpha-3DGenSkill](https://github.com/ig-shadow-walker/BlenderXAlpha-3DGenSkill) separates provider generation from Blender import/placement and documents Alpha3D, Tripo and Meshy adapters. Its README distinguishes live-verified Alpha3D from documented Tripo/Meshy support. None has been connected or tested by this Skill release.
+[Agent-Fleet-skills](https://github.com/zixwei/Agent-Fleet-skills) is a large multi-domain collection containing Blender specialist entries. Its existence is not a tested coherent Blender installation. We use independently written specialist routing rather than copying the collection.
+
+## Provider-neutral workflow
+Discover actual available tools and authenticated read access; never invent tool names or assume a listed connector is live. Record provider/model/version, input reference authorization, requested format, target dimensions, job ID, seed/settings if exposed and exact returned asset provenance.
+Prefer reuse of an existing accepted base for repeated objects. For paid generation establish the actual price and explicit spending authorization before submitting; general permission to improve a local Skill is not a paid-job budget.
+Poll the actual job until success/failure/timeout, retain the identifier and avoid duplicate submissions. Download only the requested result and inspect its format/dependencies before import. Do not execute embedded scripts or rewrite GLB data blindly to bypass validation.
+Import into a new isolated collection, normalize documented scale/orientation, ground/place using measured bounds, preserve the original result and inspect multiple views.
+Then perform cleanup, topology/UV/material repair, silhouette and landmark comparison, runtime optimization and GLB round-trip. A provider's "game-ready" label does not replace these checks.
+A single image leaves hidden sides ambiguous. Never claim exact full 3D reconstruction from an unobserved back surface.
+
+## Hybrid reconstruction when the generated shape is preferred
+
+Use this route when comparison or user feedback favors the learned silhouette/volume but rejects its colors, texture, symbols or relief. This is a conditional method choice, not a recommendation to generate every asset or a promise of exact likeness. Preserve the preferred masses; the original multiview reference still governs details and unseen-side corrections.
+
+1. Freeze the raw generated asset, provenance and a registered multiview checkpoint. Record which proportions the user preferred; "closer" is not acceptance of every generated feature. Keep a hidden, unchanged shape proxy for comparison.
+2. Inspect the base with its textures, with neutral clay, and under a broad grazing light. Classify defects by cause: baked stains/highlights in albedo, wrong roughness/normal response, actual mesh corrugation, incorrect component shapes, and misplaced markings. Changing a shader cannot remove geometric lumps; smoothing geometry cannot remove a painted shadow.
+3. Retain good large forms while repairing local mesh noise, topology and attachments. For retopology, fit the clean surface to the preserved masses and verify silhouette/landmarks from front, side, back and oblique views. Avoid unreviewed global smoothing/decimation that shrinks the head, rounds corners or merges layered clothing. Rebuild only incorrect components, such as malformed ornaments or missing armor, rather than replacing the whole preferred body with primitive blocks.
+4. Re-author material regions and usable UVs on the clean surface. Replace corrupted albedo with clean region colors and reference-guided painted details; reconstruct roughness/coat and emission separately. Reproject source images only where view coverage and seams support it, without retaining baked light/shadow as permanent base color. Do not blindly transfer the old texture or bake its unwanted relief into a new normal map. Use separate fitted decals or clean geometry for reference-critical symbols, seams and panel boundaries.
+5. Compare the raw base, cleaned geometry and new appearance from the same cameras, scale and light. Check the silhouette against both the original references and the preferred base so a cleaner surface does not conceal a worse likeness. Keep shape preservation, appearance improvement, topology/export QA and user acceptance as separate findings. Learned textures, hand-painted textures and real geometric relief must be identified honestly.
+6. Deliver the preserved raw base plus editable cleaned source, maps and verified export. Record what was actually rebuilt/retextured, remaining inferred geometry and unperformed rig/runtime work. Do not label a few overlaid logos or a hue change as complete surface reconstruction, and do not invent a numerical likeness score.
+
+This workflow requires a new inspected modeling iteration to establish improvement. Updating these instructions alone does not repair an existing model or authorize resuming modeling after a hold.

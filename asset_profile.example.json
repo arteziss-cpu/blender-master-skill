@@ -1,0 +1,29 @@
+{
+  "profile_name": "stylized_fantasy_game",
+  "target_engine": "Godot",
+  "visual_style": "stylized fantasy, readable silhouettes, rich but controlled detail",
+  "unit_system": "METRIC",
+  "asset_scale_reference": "character_height_must_be_defined_per_project",
+  "coordinate_contract": {
+    "blender_up_axis": "Z",
+    "forward_axis": "verify_against_project_and_glb_import_settings"
+  },
+  "performance": {
+    "triangle_budgets": "set_per_asset_class_and_target_platform",
+    "texture_resolution": "set_per_asset_class",
+    "lod_levels": "use_when_camera_distance_or_instance_count_justifies_them",
+    "collision": "separate_simplified_collision_geometry"
+  },
+  "materials": {
+    "workflow": "PBR",
+    "shader": "Principled BSDF",
+    "bake_procedural_materials_before_glb_export": true
+  },
+  "quality": {
+    "multi_view_review": true,
+    "macro_detail_review": true,
+    "minimum_visual_repair_passes_for_complex_assets": 2,
+    "glb_reimport_check": true,
+    "godot_import_check": true
+  }
+}

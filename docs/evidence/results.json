@@ -1,0 +1,57 @@
+{
+  "kind": "Historic technical summaries, not current model tests",
+  "assets": [
+    {
+      "asset": "dragon_native",
+      "skill_version": "1.4.1",
+      "route": "NATIVE",
+      "triangles": 267080,
+      "errors": 0,
+      "warnings": 2,
+      "scope": "Historic saved QA; not rerun by documentation preparation.",
+      "roundtrip": {}
+    },
+    {
+      "asset": "character_native",
+      "skill_version": "1.4.1",
+      "route": "NATIVE",
+      "triangles": 72280,
+      "errors": 0,
+      "warnings": 192,
+      "scope": "Historic saved QA; not rerun by documentation preparation.",
+      "warning_note": "When qa_export.json is available it is preferred. Otherwise comparison QA warnings include glTF seam/name/transform diagnostics; do not equate them with source defects."
+    },
+    {
+      "asset": "character_hybrid",
+      "skill_version": "1.4.3",
+      "route": "HYBRID",
+      "triangles": 277254,
+      "errors": 0,
+      "warnings": 0,
+      "scope": "Historic saved QA; not rerun by documentation preparation.",
+      "roundtrip": {
+        "source_triangles": 277254,
+        "reimport_triangles": 277254,
+        "maximum_bound_error_m": 0.0,
+        "linear_rgba_render_mae": 1.1409304079279536e-06
+      }
+    },
+    {
+      "asset": "dragon_hybrid",
+      "skill_version": "1.4.3",
+      "route": "HYBRID",
+      "triangles": 317096,
+      "errors": 0,
+      "warnings": 0,
+      "scope": "Historic saved QA; not rerun by documentation preparation.",
+      "roundtrip": {
+        "source_triangles": 317096,
+        "reimport_triangles": 317096,
+        "maximum_bound_error_m": 0.0,
+        "linear_rgba_render_mae": 0.0001415044243913144
+      }
+    }
+  ],
+  "appearance": "See showcase for user assessment and remaining differences; no numerical likeness certification.",
+  "runtime": "No certified rig, animation, LOD, collision or target-engine/mobile validation."
+}
