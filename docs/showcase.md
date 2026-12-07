@@ -1,43 +1,33 @@
-# Example example documentation
+# Character gallery
 
-The examples below describe saved Blender work. Reference-art comparison images are not distributed in this release; their public redistribution rights have not been established.
+Each comparison shows the owner's reference artwork, a model authored directly in Blender using the skill, and a TRELLIS-generated base refined with the skill. All model images are actual saved Blender renders.
 
-## Red dragon
+## Cyber Hero
 
+![Cyber Hero: reference, skill only, and TRELLIS plus skill](media/cyber_hero_comparison.jpg)
 
-The native version uses anatomical sections, sculpted transitions and procedural relief. The hybrid starts from a generated volume and reconstructs optical eyes, nostrils, chest plates, scale cells, claws and clean surface materials.
+The native result uses authored meshes, sections and separate details. The hybrid finish restores face framing, eye size, color boundaries, headphone layers, clothing details and emissive symbols while preserving useful generated volumes.
 
-The hybrid improves the overall likeness, while the muzzle expression, scale density/coverage and horn color remain approximate. Hidden anatomy is inferred from a single illustrated view.
+The native example used skill 1.4.1; the later hybrid finish used 1.4.3 and received additional cleanup and detail passes. Cameras and studio presentation differ. This is a historical comparison, not an isolated test of generator quality.
 
+The reference sheet includes several views. The generator received a single front-three-quarter crop; the other views guided Blender review rather than multiview generation. Hair, clothing folds and shoes remain approximate.
 
-The locally inspected raw/finished pair uses matching camera, lighting, framing and exposure. It shows the actual Blender finishing stage; it is not a speed or quality guarantee for every input.
+## Cyber Shadow
 
-## Stylized character
+![Cyber Shadow: reference, skill only, and TRELLIS plus skill](media/cyber_shadow_comparison.jpg)
 
+These original A/B results both used skill 1.4.1. The two exported models were rendered at matching model height, camera and lighting. The reference illustration has an approximate drawn perspective.
 
-The hybrid finish restores the face border, eye size, white neck, shoulder/sleeve division, dark cuffs, headphone layers, shirt crown, belt and pockets. Hair, clothing folds and shoe details remain simplified.
+The TRELLIS route already includes local Blender material/marking repairs. It is not raw output. Generated textures, extra ornaments, cape details and lower-leg colors still differ from the reference. The native version has simpler, more controlled details but also differs in proportions and garment forms.
 
-The source sheet contains several views. The generator received one front-three-quarter crop; other source views were reviewed during Blender work, not supplied as multiview conditioning.
+The generated Shadow mesh retains documented topology defects after spatial welding; it is not certified as a closed solid or deformation-ready asset. Neither route has a tested rig, animation, LODs or target-engine validation.
 
-Glow in the finished render combines exported emissive materials with Blender compositor glow. Target-engine glow was not verified.
+## Comparison scope
 
-## How to read the comparisons
+The gallery illustrates two real workflows and their remaining limitations. It does not assign a numerical likeness score or claim that one method always produces a better result. Images use cropping, captions and uniform resizing only; no individual body part was deformed to improve the comparison.
 
-Native examples were authored using skill **1.4.1**; the later hybrid finishes used **1.4.3**. Skill **1.4.4** packages the documentation and portable guidance; it did not generate new example models.
+Character references are the project owner's personal artwork. The owner confirmed rights and authorized public display. This does not automatically grant the gallery images the project's MIT code license.
 
-The main example documentation compares historical iterations with different finishing effort, cameras and lighting. Images use cropping and uniform whole-image scaling, without per-part deformation. No percentage of artistic similarity is inferred.
+No dragon source artwork is included in this gallery.
 
-## Saved technical results
-
-| Model | Evaluated triangles | Errors | Warnings |
-|---|---:|---:|---:|
-| Native dragon | 267,080 | 0 | 2 |
-| Native character | 72,280 | 0 | Reviewed source warnings |
-| Hybrid character | 277,254 | 0 | 0 |
-| Hybrid dragon | 317,096 | 0 | 0 |
-
-The final hybrid character and dragon GLBs were imported back into Blender. Triangle counts and bounds matched their export sources. Same-camera linear RGBA render differences were approximately 0.00000114 and 0.00014150 respectively.
-
-These are static visual prototypes, not optimized mobile-game assets. Rigging, animation, collision, LODs and target-engine checks remain separate tasks. The technical summaries are preserved in [evidence](evidence/results.json); they are historical results rather than tests rerun for this release.
-
-[Media provenance](media/README.md) · [Third-party notices](../THIRD_PARTY_NOTICES.md)
+[Technical evidence](evidence/results.json) · [Media provenance](media/README.md) · [Third-party notices](../THIRD_PARTY_NOTICES.md)

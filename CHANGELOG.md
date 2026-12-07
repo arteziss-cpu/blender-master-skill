@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Restore an illustrated character gallery in English and Russian READMEs, with owner-authorized references and real native/hybrid Blender renders.
+- Document comparison conditions and media provenance; keep dragon artwork excluded pending the replacement reference.
+
 ## 1.4.4 — 2026-12-07
 - Publish English/Russian documentation, installation guides and illustrated native/hybrid workflows.
 - Add source provenance, validation instructions, community templates and release packaging.

@@ -6,7 +6,7 @@
 
 Blender Master Skill combines modeling guidance, specialist references and Python tools for reference-based asset creation. It helps Codex build geometry, reconstruct materials and details, inspect multiple views, check meshes and export GLB files.
 
-**Version 1.4.4 · MIT-licensed code and documentation · Blender CLI or a compatible bridge**
+**MIT-licensed code and documentation · Blender CLI or a compatible bridge**
 
 ## Native modeling and generated bases
 
@@ -21,21 +21,21 @@ Use the skill on its own to build directly in Blender, or combine it with an opt
 
 TRELLIS is optional and installed separately. The skill does not include Blender, a generator runtime or model weights.
 
-## Example workflows
+## Examples
 
-### Red dragon
+### Cyber Hero
 
+![Cyber Hero: reference, skill only, and TRELLIS plus skill](docs/media/cyber_hero_comparison.jpg)
 
-The hybrid workflow starts with a generated volume, then reconstructs the eyes, nostrils, chest plates, scales, claws and surface materials in Blender. The native example uses authored anatomical sections and procedural detail.
+The native version is built directly in Blender. The hybrid version preserves generated volume and reconstructs the face frame, eyes, color boundaries, clothing details and emissive symbols.
 
-### Stylized character
+### Cyber Shadow
 
+![Cyber Shadow: reference, skill only, and TRELLIS plus skill](docs/media/cyber_shadow_comparison.jpg)
 
-The hybrid finish restores clean color boundaries, face framing, eyes, headphone layers, clothing details and emissive symbols while retaining the useful base volumes.
+This second character compares the two original routes under matching model camera and lighting. The TRELLIS route includes Blender repairs; its generated textures and inferred details still need refinement.
 
-Comparison images are excluded from this release pending confirmation of source-art redistribution rights.
-
-These examples come from successive development iterations, with different skill versions and finishing effort. They illustrate the two workflows; they are not a controlled benchmark. See [comparison conditions and evidence](docs/showcase.md). [Demo media have separate provenance](THIRD_PARTY_NOTICES.md) and are not an MIT asset library.
+These are real saved model renders, not image mockups. The examples show successive development work rather than a universal quality ranking. [Comparison conditions and limitations](docs/showcase.md) are documented separately. The project owner supplied the character references and authorized their publication.
 
 ## Get started with Codex
 

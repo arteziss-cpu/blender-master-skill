@@ -17,9 +17,13 @@ This project is independent and does not imply endorsement.
 
 ## Demonstration artwork and renders
 
-Reference-art comparison images and derived demo renders are excluded from this release. Public redistribution rights for the source artwork have not been established. No source-art license, commercial reuse right or MIT asset-library grant is implied.
+The project owner supplied the character artwork and confirmed ownership and authorization for its public display on 7 December 2026. Gallery comparisons combine cropped character references with actual Blender renders created during development.
 
-The textual examples document the modeling workflow and historical technical results. Images may be added after their provenance and redistribution terms are confirmed. No third-party weights, generator binaries, complete model scenes or private work logs are distributed.
+The gallery images illustrate the workflow. Public display authorization does not automatically grant rights to reuse the source art or model renders under the project's MIT code license. No separate broad asset-library license is declared.
+
+No dragon source image is included in this update. No third-party weights, runtime binaries, complete model scenes or private work logs are distributed.
+
+See [media provenance](docs/media/README.md) and the [hash manifest](docs/media/manifest.json).
 
 ## Research
 

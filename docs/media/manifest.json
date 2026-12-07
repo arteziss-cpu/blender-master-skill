@@ -1,5 +1,60 @@
 {
-  "status": "DEMONSTRATION_MEDIA_NOT_DISTRIBUTED",
-  "reason": "Source-reference redistribution rights not established.",
-  "outputs": []
+  "purpose": "Character workflow comparison",
+  "publication_authorization": {
+    "date": "2026-12-07",
+    "basis": "Project owner confirmed that both character reference images are their original personal artwork and explicitly authorized their use in the public examples."
+  },
+  "scope": "Character reference crops and model renders only. No dragon artwork is included.",
+  "license_scope": "Public display authorized. Project MIT license does not automatically license reuse of the reference art or demo renders.",
+  "transforms": "Whole-image crop, uniform resize, white compositing, captions and layout. No part deformation or invented render.",
+  "outputs": [
+    {
+      "path": "cyber_hero_comparison.jpg",
+      "bytes": 239807,
+      "sha256": "72d4bce34edd7403d7765716a3eb69f76d61ea9b8a3d0d9f42a2799fd36dc0e7"
+    },
+    {
+      "path": "cyber_shadow_comparison.jpg",
+      "bytes": 245165,
+      "sha256": "0e434a93200d9aabe781b67cbc6563203b9c6343157c437a7f47039b1a29776d"
+    }
+  ],
+  "sources": [
+    {
+      "role": "cyber_hero/reference",
+      "sha256": "3c1d64aef8e70d17c1faaa10a6781e00f6408796a608c3ffc091fc1178d364bc",
+      "crop": [
+        730,
+        90,
+        965,
+        450
+      ]
+    },
+    {
+      "role": "cyber_hero/native",
+      "sha256": "57fb45b0bbd64aa4cde9fef2bdd9a55fbf31ab4daa248c100a4382907a5e7433"
+    },
+    {
+      "role": "cyber_hero/hybrid_finish",
+      "sha256": "f14ad5f4e23bc996c64ddf66db34bc5b67c3a74e510901d0b367f85d7cdc3dfa"
+    },
+    {
+      "role": "cyber_shadow/reference",
+      "sha256": "d0791a57297a876a85d9dcee45f2019f8bc99d84f18ad331f9ac6f727472374d",
+      "crop": [
+        635,
+        150,
+        845,
+        412
+      ]
+    },
+    {
+      "role": "cyber_shadow/native",
+      "sha256": "5a384a647b1cec56b5ccc79c7ad88ed8fe8874809f4bd1f9c12a60f453f8263c"
+    },
+    {
+      "role": "cyber_shadow/hybrid",
+      "sha256": "bd3a241878a0b4533794d54e8fcda1e04f9b8de908047362258d777a3cbde34e"
+    }
+  ]
 }
