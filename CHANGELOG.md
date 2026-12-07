@@ -1,8 +1,13 @@
 # Changelog
 
-## Unreleased
-- Restore an illustrated character gallery in English and Russian READMEs, with owner-authorized references and real native/hybrid Blender renders.
-- Document comparison conditions and media provenance; keep dragon artwork excluded pending the replacement reference.
+## 1.4.5 — 2026-12-07
+- Plan reference-critical fine details before blockout; track coverage, scale, density, direction, implementation and export survival with close-up evidence.
+- Add conditional bilateral construction/verification for paired anatomy, preserving intentional asymmetry and checking actual GLB output.
+- Publish the owner-reviewed chest, barrel, crystal and Rubin comparisons plus two earlier character turntables: six references,12 static model variants and real360-degree previews.
+- Provide editable Blender sources and GLB examples as separate release downloads, with provenance, checksums and explicit limitations.
+- Add Claude Code setup alongside Codex and retain host-specific authorization boundaries.
+- Provide English-first documentation with Russian, French, German and Spanish overviews, and English captions on the reviewed gallery.
+- No model appearance is changed by this release. The examples remain static prototypes, not exact-likeness or game-ready certification.
 
 ## 1.4.4 — 2026-12-07
 - Publish English/Russian documentation, installation guides and illustrated native/hybrid workflows.

@@ -1,24 +1,18 @@
-# Blender Master Skill 1.4.4
+# Blender Master Skill 1.4.5
 
-Create and refine Blender assets with Codex using native modeling or an optional TRELLIS-generated base.
+This release adds fine-detail planning and bilateral verification guidance, and publishes the owner-reviewed six-example gallery with 12 model variants, real 360-degree orbits, references and downloadable editable/GLB examples.
 
-## Included
+The new detail ledger records coverage, scale/density, direction, geometry versus pigment/emission, export representation and close-up evidence before blockout. The bilateral gate declares a mirror plane, paired anatomy and intentional asymmetry, and repeats checks after export. These guidance changes do not alter existing model appearance or certify exact likeness.
 
-- English and Russian overviews with dragon and character workflow descriptions.
-- Installation, method selection, TRELLIS boundaries, validation and troubleshooting guides.
-- Specialist modeling references and Blender geometry, material, QA and GLB tools.
-- Contribution, support, security and release guidance.
-- Issue/PR templates and explicit media provenance.
-- Portable feedback-bridge instructions that depend on the user's own configuration and authorization.
+The Windows installer and portable authorization boundaries from 1.4.4 are retained. Codex and Claude Code installation/invocation guides are included; the gallery was executed through Codex and Blender CLI. Blender and optional TRELLIS runtime/weights are installed separately.
 
-The Blender modeling helpers are unchanged. The Windows installer now rejects overlapping source/destination paths and junctions before overwrite; six regression checks cover installation and replacement. Example models were built with earlier skill versions; the gallery states their comparison conditions and remaining differences.
+The main README and release text are in English. Russian, French, German and Spanish overviews link to the same reviewed models and include the same limitations. Gallery captions are in English; original reference artwork is preserved.
 
-## Requirements
+## Downloads
 
-Install Blender separately and provide Codex with a permitted execution route. TRELLIS, its weights and runtime are optional external components.
+- `blender-master-skill-1.4.5.zip`: installable source, tools, tests and illustrated documentation.
+- `blender-master-examples-1.4.5.zip`: 12 reviewed `.blend`/`.glb` variants, references, comparisons and provenance.
+- Six smaller `*-glb-pair-1.4.5.zip` downloads.
+- `SHA256SUMS.txt`: checksums for every package.
 
-## Scope
-
-The documented examples are static visual prototypes. Rigging, animation, runtime optimization and target-engine validation are not certified. Project code/documentation use MIT; source art, demo renders and external software have separate provenance.
-
-Download the versioned source ZIP and verify its SHA-256 checksum. The archive contains the installable skill, references, tools, tests and documentation; no private work history or third-party weights are included.
+Code/docs use MIT; artwork/models retain separate owner rights. All models are static prototypes with [documented limitations](showcase.md). No rig, LOD, collision, mobile optimization or Godot certification is implied.

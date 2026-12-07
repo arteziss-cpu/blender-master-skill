@@ -4,7 +4,7 @@
     "date": "2026-12-07",
     "basis": "Project owner confirmed that both character reference images are their original personal artwork and explicitly authorized their use in the public examples."
   },
-  "scope": "Character reference crops and model renders only. No dragon artwork is included.",
+  "scope": "Historical character stills. The owner-reviewed six-example gallery and12model variants are documented in reviewed/manifest.json.",
   "license_scope": "Public display authorized. Project MIT license does not automatically license reuse of the reference art or demo renders.",
   "transforms": "Whole-image crop, uniform resize, white compositing, captions and layout. No part deformation or invented render.",
   "outputs": [

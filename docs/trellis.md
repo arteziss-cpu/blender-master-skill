@@ -12,8 +12,12 @@ The examples used a separately installed **trellis.cpp / TRELLIS.2** local runti
 |---|---:|---:|---:|
 | Character base | 512 | 42 | 12 |
 | Dragon base | 512 | 7 | 20 |
+| New chest / barrel / crystal | 512 | 42 | 20 |
+| New Rubin, selected RGB input | 512 | 42 | 24 |
 
 A dragon seed-42/12-step attempt was rejected before selecting the seed-7 base. Settings alone do not make the initial bad attempt a baseline of the finished asset.
+
+The first two rows describe historical development examples. The current six-example collection is in the [showcase](showcase.md). The first new Rubin attempt with an RGBA input produced a flat card and was rejected; a separate RGB-input generation supplied the selected volumetric base. Other failed generation trials remain outside this reviewed release. Runtime success does not guarantee useful volume or likeness.
 
 The test machine used an RTX 3070 Ti with 8 GB VRAM and the local C++ runtime. This is evidence about those recorded jobs, not a general hardware requirement or support promise. Runtime binary, weights, dependency installers and paid-provider credentials are not included in this repository.
 
@@ -30,9 +34,11 @@ No generic TRELLIS connector is shipped here. Codex must discover an actually av
 
 ## What Blender changed
 
-For the hybrid dragon: clean reconstructed skin materials, carved nostrils, independent optical eye components, an authored smaller horn, eight new chest shells, 215 fitted closed scale cells and corrected nail colors. The generated proxy remains unchanged in the source scene.
+For the current hybrid Rubin: preserved the raw base, refined surface response, retained the inferred tail separately and constructed the body/paired anatomy through an explicit Mirror plane. Added 1674 shallow geometric skin shields plus fine normal detail. Coverage and attachment remain uneven; facial and claw forms still differ from the sheet.
 
-For the hybrid character: clean color ownership, face border, enlarged eyes, filled emissive crowns, headphone layers, sleeve/cuff boundaries, pocket details, belt and leg modules, on the cleaned base from its cleanup stage.
+For the earlier hybrid Cyber Hero: corrected color regions, face border, eye size, emissive crowns, headphone layers, cuffs, pocket details, belt and leg modules. Existing character appearance was not edited for this release; only new camera orbits were prepared.
+
+For chest/barrel, removed generated background skirts and refined wood/metal response; the chest also received new lower rails and a rebuilt ruby. The crystal received a registered fracture-emission atlas. All current previews rotate the actual reimported GLB, and remaining defects are listed in the showcase.
 
 The skill does not simply apply a filter to a rendered image. It works on editable scene components and validates a real exported model.
 

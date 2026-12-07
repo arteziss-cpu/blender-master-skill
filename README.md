@@ -1,98 +1,107 @@
 # Blender Master Skill
 
-**Create and refine 3D assets in Blender with Codex.**
+[English](README.md) · [Русский](README.ru.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
 
-[Русский](README.ru.md) · [Installation](docs/installation.md) · [Examples](docs/showcase.md) · [Workflow](docs/workflow.md) · [Latest release](https://github.com/arteziss-cpu/blender-master-skill/releases/latest)
+**Create and refine 3D assets in Blender with Codex or Claude Code.**
 
-Blender Master Skill combines modeling guidance, specialist references and Python tools for reference-based asset creation. It helps Codex build geometry, reconstruct materials and details, inspect multiple views, check meshes and export GLB files.
+[Русский](README.ru.md) · [Codex setup](docs/installation.md) · [Claude Code setup](docs/claude-code.md) · [Examples and 360°](docs/showcase.md) · [Download models](docs/downloads.md) · [Latest release](https://github.com/arteziss-cpu/blender-master-skill/releases/latest)
 
-**MIT-licensed code and documentation · Blender CLI or a compatible bridge**
+Blender Master Skill combines reference-based modeling guidance, specialist references and Python tools. It supports geometry, materials, fine detail, lighting, visual review, mesh audits and GLB export. Blender and optional image-to-3D engines are installed separately.
 
-## Native modeling and generated bases
+## Two ways to build
 
-Use the skill on its own to build directly in Blender, or combine it with an optional TRELLIS-generated starting mesh.
-
-| | Native Blender workflow | TRELLIS + Blender workflow |
+| | Native Blender | TRELLIS + Blender |
 |---|---|---|
-| Starting point | Geometry authored from reference measurements | A generated 3D base imported into Blender |
-| Construction | Meshes, sections, curves, sculpting and procedural tools | Preserve useful volumes and rebuild incorrect parts |
-| Finishing | Materials, detail, lighting and visual review | Clean geometry, recreate materials and restore details |
-| Delivery | Editable source, previews, technical report and GLB | The same checks, plus preserved generator provenance |
+| Starting point | Geometry authored in Blender from the reference | A separately generated 3D base |
+| Work | Sections, meshes, curves, sculpting and procedural detail | Keep useful shape; repair geometry, surfaces and markings |
+| Checks | Multi-view critique, details, export and reimport | The same checks, plus raw-base preservation and volume checks |
 
-TRELLIS is optional and installed separately. The skill does not include Blender, a generator runtime or model weights.
+The skill is the modeling/finishing workflow. TRELLIS is an optional external shape generator, not a bundled engine or a requirement.
 
-## Examples
+## Reviewed examples
+
+![Six actual model comparisons, native Blender and TRELLIS plus Blender,360-degree rotation](docs/media/reviewed/all_six_360.gif)
+
+Each panel rotates an actual exported GLB. In the comparisons below: **reference → native Blender → TRELLIS + Blender**. The owner reviewed this collection and authorized publication on 7 December 2026. Model geometry and appearance were kept as shown during that review.
+
+### Chest
+
+![Chest: reference, native Blender, TRELLIS plus Blender](docs/media/reviewed/chest_comparison.png)
+
+[Watch 360°](docs/media/reviewed/chest_comparison_360.gif) · [GLB download and editable sources](docs/downloads.md#chest)
+
+### Barrel
+
+![Barrel: reference, native Blender, TRELLIS plus Blender](docs/media/reviewed/barrel_comparison.png)
+
+[Watch 360°](docs/media/reviewed/barrel_comparison_360.gif) · [GLB download and editable sources](docs/downloads.md#barrel)
+
+### Crystal
+
+![Crystal: reference, native Blender, TRELLIS plus Blender](docs/media/reviewed/crystal_comparison.png)
+
+[Watch 360°](docs/media/reviewed/crystal_comparison_360.gif) · [GLB download and editable sources](docs/downloads.md#crystal)
+
+### Rubin dragon
+
+![Rubin dragon: reference, native Blender, TRELLIS plus Blender](docs/media/reviewed/rubin_comparison.png)
+
+[Watch 360°](docs/media/reviewed/rubin_comparison_360.gif) · [GLB download and editable sources](docs/downloads.md#rubin)
 
 ### Cyber Hero
 
-![Cyber Hero: reference, skill only, and TRELLIS plus skill](docs/media/cyber_hero_comparison.jpg)
+![Cyber Hero: reference, native Blender, TRELLIS plus Blender](docs/media/reviewed/cyber_hero_comparison.png)
 
-The native version is built directly in Blender. The hybrid version preserves generated volume and reconstructs the face frame, eyes, color boundaries, clothing details and emissive symbols.
+[Watch 360°](docs/media/reviewed/cyber_hero_comparison_360.gif) · [GLB download and editable sources](docs/downloads.md#cyber-hero)
 
 ### Cyber Shadow
 
-![Cyber Shadow: reference, skill only, and TRELLIS plus skill](docs/media/cyber_shadow_comparison.jpg)
+![Cyber Shadow: reference, native Blender, TRELLIS plus Blender](docs/media/reviewed/cyber_shadow_comparison.png)
 
-This second character compares the two original routes under matching model camera and lighting. The TRELLIS route includes Blender repairs; its generated textures and inferred details still need refinement.
+[Watch 360°](docs/media/reviewed/cyber_shadow_comparison_360.gif) · [GLB download and editable sources](docs/downloads.md#cyber-shadow)
 
-These are real saved model renders, not image mockups. The examples show successive development work rather than a universal quality ranking. [Comparison conditions and limitations](docs/showcase.md) are documented separately. The project owner supplied the character references and authorized their publication.
+These are static visual prototypes with visible differences: Rubin's face and scale coverage, learned surface irregularities, simplified wood grain and moss. They are not a controlled benchmark or a claim of 95–100% likeness. [Comparison conditions and limitations](docs/showcase.md) separate visual review, technical QA and target-engine readiness.
 
-## Get started with Codex
+## Use with Codex
 
-Install the skill as `blender-master` in your user or project `.agents/skills` directory. From the repository root on Windows:
+Install the complete skill as `blender-master` in your user or project `.agents/skills` folder. From this checkout on Windows:
 
 ```powershell
 .\install_codex.ps1 -Scope user
 ```
 
-Provide Codex with access to an installed Blender executable, then invoke:
+Give Codex a Blender executable and an output folder, then ask:
 
 ```text
-$blender-master Create a stylized creature from this reference using native Blender tools.
-Preserve the proportions and palette. Deliver an editable .blend, a static GLB,
-four preview views and a technical QA report.
+$blender-master Reconstruct this reference in Blender.
+Before modeling, list the proportions, paired parts, colors and small details.
+Preserve intentional asymmetry. Build geometry and materials, inspect multiple views,
+repair the main differences, and deliver .blend, GLB, close-ups and 360-degree previews.
+Check the actual GLB after reimport; list remaining differences.
 ```
 
-For a generated base:
+For a hybrid test, explicitly request an available TRELLIS runtime for the initial base, preserve its raw output, then use Blender for repairs and finishing. Verify real body depth before accepting a generated result.
 
-```text
-$blender-master Use the available local TRELLIS runtime for the initial shape.
-Preserve the raw output, then refine geometry, materials and details in Blender.
-Compare raw and finished models under matching camera and lighting conditions.
-```
+## Use with Claude Code
 
-The [installation guide](docs/installation.md) covers project scope, manual installation, Blender access and the optional feedback bridge. Skill locations and invocation follow [OpenAI's documentation](https://learn.chatgpt.com/docs/build-skills).
+Copy the complete skill folder into `<project>/.claude/skills/blender-master` or `~/.claude/skills/blender-master`, and invoke `/blender-master`. See the [Claude Code guide](docs/claude-code.md). This is a documented setup route; the illustrated examples were executed through Codex and Blender CLI, not an end-to-end Claude session.
 
-## What the workflow covers
+## Details are part of the brief
 
-- Reference measurements, silhouettes, landmarks and component relationships.
-- Organic, character, hard-surface, environment and procedural modeling.
-- PBR materials, gloss, surface relief, layered colors and emission.
-- Multiple-view inspection and focused repair passes.
-- Mesh audits, separate export copies and GLB reimport checks.
-- Optional local evidence collection and reviewed skill maintenance.
+Version 1.4.5 adds an early detail ledger: reference crop, target part, coverage, scale/density, relief versus color/emission, implementation and export evidence. Scales need coherent overlap and attachment; wood needs directed grain; crystals need clear facets and defined fracture glow. Close-ups and reimport checks must show that these survive finishing. Merely having a red material or a texture node is insufficient.
+
+Paired anatomy uses an explicit mirror plane when the design calls for symmetry. Keep approved asymmetrical tails/poses separate, and verify the pairs in unobscured views and the exported geometry.
 
 ## Requirements and limits
 
-The illustrated assets were created with **Blender 4.5.17 LTS** through its background CLI. The agent needs local execution permissions or a compatible Blender bridge. Regular Python runs host utilities; Blender runs scripts that import `bpy`.
-
-The optional generated bases used **trellis.cpp / TRELLIS.2**. Its installation and hardware requirements are separate from the Microsoft reference implementation; see [TRELLIS setup boundaries](docs/trellis.md).
-
-The examples are static visual prototypes. Rigging, animation, collision, LODs, mobile budgets and target-engine behavior require additional work and validation. Technical QA does not certify exact likeness or game readiness.
+- Install Blender separately and provide a permitted CLI or compatible bridge route. Gallery renders used Blender 4.5.17 LTS.
+- TRELLIS.2 / trellis.cpp, their runtime and model weights are optional external components with their own requirements and terms; see [TRELLIS](docs/trellis.md).
+- Run host utilities with regular Python and Blender scripts with Blender's `bpy` environment.
+- Static examples are not rigged or certified for collision, LODs, mobile budgets or Godot. Hybrid meshes retain topology/texture issues requiring further work.
+- MIT covers project code/documentation. Demonstration art, model files and renders have [separate rights](THIRD_PARTY_NOTICES.md).
 
 ## Documentation
 
-| Guide | Contents |
-|---|---|
-| [Installation](docs/installation.md) | Codex setup, execution routes and first checks |
-| [Workflow](docs/workflow.md) | Reference → construction → finishing → review → export |
-| [Examples](docs/showcase.md) | Comparison images, provenance and remaining differences |
-| [TRELLIS](docs/trellis.md) | Optional generated-base route |
-| [Validation](docs/validation.md) | Test, audit and export commands |
-| [Troubleshooting](docs/troubleshooting.md) | Common setup, material and export problems |
-| [Contributing](CONTRIBUTING.md) | Reproducible issues and focused changes |
-| [Security](SECURITY.md) · [Support](SUPPORT.md) | Reporting and assistance |
+[Installation](docs/installation.md) · [Workflow](docs/workflow.md) · [Examples](docs/showcase.md) · [Downloads](docs/downloads.md) · [Validation](docs/validation.md) · [Troubleshooting](docs/troubleshooting.md) · [Contributing](CONTRIBUTING.md) · [Release notes](docs/release-notes.md)
 
-[Changelog](CHANGELOG.md) · [Release notes](docs/release-notes.md) · [Sources](SOURCES.md) · [License](LICENSE)
-
-This independent project is not affiliated with OpenAI, the Blender Foundation or Microsoft. External applications, weights and demonstration media retain their own terms.
+This independent project is not affiliated with OpenAI, the Blender Foundation or Microsoft.

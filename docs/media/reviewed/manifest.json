@@ -1,0 +1,227 @@
+{
+  "version": "1.4.5",
+  "reviewed_for_publication": "2026-12-07",
+  "permission": "Owner supplied the original artwork and authorized publication of these reviewed models, references, comparisons and turntables.",
+  "license_scope": "Code/docs MIT; artwork, renders and demonstration models retain separate owner rights. See THIRD_PARTY_NOTICES.md.",
+  "comparison": "Actual GLB camera orbits,48 poses,4000ms; each model framed to fit its full orbit. Reference is a static source crop. Not a calibrated likeness benchmark.",
+  "assets": [
+    {
+      "id": "chest",
+      "name": "Chest",
+      "reference": "chest_reference.png",
+      "comparison": "chest_comparison.png",
+      "turntable": "chest_comparison_360.gif",
+      "routes": [
+        {
+          "method": "Native Blender",
+          "triangles": 35706,
+          "glb_sha256": "67818304ea273603e9033f4d0fb61be1dbdc158fb7584849e77a0a6a0a69898a",
+          "file": "models/chest/native/chest.glb",
+          "height_m": 1.017391,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        },
+        {
+          "method": "TRELLIS + Blender",
+          "triangles": 129016,
+          "glb_sha256": "dcd21f73c63f2ce152a1ddbae9a8341918ffc4b3ce6dcfb1c2b654dbfc7ac06a",
+          "file": "models/chest/hybrid/chest.glb",
+          "height_m": 0.983,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        }
+      ],
+      "reference_source_sha256": "18eca0745e9c963b3800c6460bf6fe24ecaba533753ea9d45658369c0281f249",
+      "reference_sha256": "531b0b589d189bfaee79b2a958d6e3f4c312a4eedb8e64a54219b4604d6b523d",
+      "reference_pixel_sha256": "a5284df9d1fb715295446967e07e797615425c1d0f4974e1ab087cf02310ab7c",
+      "reference_metadata": "Nonvisual metadata removed; pixels preserved"
+    },
+    {
+      "id": "barrel",
+      "name": "Barrel",
+      "reference": "barrel_reference.png",
+      "comparison": "barrel_comparison.png",
+      "turntable": "barrel_comparison_360.gif",
+      "routes": [
+        {
+          "method": "Native Blender",
+          "triangles": 23492,
+          "glb_sha256": "0f1a100d0a0c74c530a13584a4a2a763a97c826687d55e4f266cbf15a854dea3",
+          "file": "models/barrel/native/barrel.glb",
+          "height_m": 0.98,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        },
+        {
+          "method": "TRELLIS + Blender",
+          "triangles": 126881,
+          "glb_sha256": "a9f04f0cdbc385635fba047398c5769d1e6230d9ae66fcd0eb3bec66b20ba7e8",
+          "file": "models/barrel/hybrid/barrel.glb",
+          "height_m": 0.968365,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        }
+      ],
+      "reference_source_sha256": "52d3da2c165c3dc3c71874254425dea7a69b7f8b4a524e81847d06321b22ea0e",
+      "reference_sha256": "1eb0759e49af60d75c1c68663fc9e18931f8164470e3b63e231f7ff294b8a012",
+      "reference_pixel_sha256": "581afa55fa898b3bec088998a9494b2b9d53cda4d834e5eb8c4ecb33b068fc53",
+      "reference_metadata": "Nonvisual metadata removed; pixels preserved"
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal",
+      "reference": "crystal_reference.png",
+      "comparison": "crystal_comparison.png",
+      "turntable": "crystal_comparison_360.gif",
+      "routes": [
+        {
+          "method": "Native Blender",
+          "triangles": 12372,
+          "glb_sha256": "2b547a41be9d4b6548e8ff0d3cbbb2c58c83c1792aae8b94bf2abf6a3f650947",
+          "file": "models/crystal/native/crystal.glb",
+          "height_m": 1.592,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        },
+        {
+          "method": "TRELLIS + Blender",
+          "triangles": 139849,
+          "glb_sha256": "c502d7a13a0106112a98576319ce5b6de49ae0552d9a919aa3495ccfb4ed8fe4",
+          "file": "models/crystal/hybrid/crystal.glb",
+          "height_m": 1.6,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        }
+      ],
+      "reference_source_sha256": "1933edf3677f82dbba9684b5facd3211efe973c60de1636e978ede44f98d1925",
+      "reference_sha256": "808ca507efed7abf3e816866777d430f6d04a9858db9ca5484c7af97ed9b7144",
+      "reference_pixel_sha256": "5a23646e40d3426aa4dd2e86bca067e87156c14f9c992a8539abea32fa85bb72",
+      "reference_metadata": "Nonvisual metadata removed; pixels preserved"
+    },
+    {
+      "id": "rubin",
+      "name": "Rubin dragon",
+      "reference": "rubin_reference.png",
+      "comparison": "rubin_comparison.png",
+      "turntable": "rubin_comparison_360.gif",
+      "routes": [
+        {
+          "method": "Native Blender",
+          "triangles": 122196,
+          "glb_sha256": "a9e678d8231b8bf9457ea59b8b9b1ba669c8cb6bc562faf1cde0aadd52db3758",
+          "file": "models/rubin/native/rubin.glb",
+          "height_m": 3.200069,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        },
+        {
+          "method": "TRELLIS + Blender",
+          "triangles": 167034,
+          "glb_sha256": "f42abddb1d667f5d310d82379eb195aa53078a14e35390eddfa6157c9451c48a",
+          "file": "models/rubin/hybrid/rubin.glb",
+          "height_m": 3.187459,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        }
+      ],
+      "reference_source_sha256": "b828ebd8f5aab587bbb7ed217e7d8173edee55bd267af943b6aa81ec1ca88b0a",
+      "reference_sha256": "78ef15f469e7464a7925a58194e24e4fcdda6603db6c685f1709a98c44e15da0",
+      "reference_pixel_sha256": "bf06410125539e9314354c3067ffbb0c025dccbad791ce633df227bc5e48bc92",
+      "reference_metadata": "Nonvisual metadata removed; pixels preserved"
+    },
+    {
+      "id": "cyber_hero",
+      "name": "Cyber Hero",
+      "reference": "cyber_hero_reference.png",
+      "comparison": "cyber_hero_comparison.png",
+      "turntable": "cyber_hero_comparison_360.gif",
+      "routes": [
+        {
+          "method": "Native Blender",
+          "triangles": 72280,
+          "glb_sha256": "c92d46148700f6ad1c69bb93f72006f911d999bf7f75aee7af08d5cd596aa9dc",
+          "file": "models/cyber_hero/native/cyber_hero.glb",
+          "height_m": 2.92866,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        },
+        {
+          "method": "TRELLIS + Blender",
+          "triangles": 277254,
+          "glb_sha256": "d23241d7f2c4d03b5cb731a68b8aadd624d15ed9ba178148d19c0f6c6c05b646",
+          "file": "models/cyber_hero/hybrid/cyber_hero.glb",
+          "height_m": 2.836618,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        }
+      ],
+      "reference_source_sha256": "b998a6c4cad12960077db98e3fa944bbda598b405efdc0c51fede1ecbab5b173",
+      "reference_sha256": "ef214eedbeb890e4bbd83bbcfbcbad36b801792a94eb3894dbfedfc42b1f14ff",
+      "reference_pixel_sha256": "f4219d4de464582f2d015afc78ff1613266e0ef84e42714dfc0722db1158bd21",
+      "reference_metadata": "Nonvisual metadata removed; pixels preserved"
+    },
+    {
+      "id": "cyber_shadow",
+      "name": "Cyber Shadow",
+      "reference": "cyber_shadow_reference.png",
+      "comparison": "cyber_shadow_comparison.png",
+      "turntable": "cyber_shadow_comparison_360.gif",
+      "routes": [
+        {
+          "method": "Native Blender",
+          "triangles": 35204,
+          "glb_sha256": "a0e091cf6f6952f65633ad865b877b11014f905e567622f80d9c636cda5be84c",
+          "file": "models/cyber_shadow/native/cyber_shadow.glb",
+          "height_m": 2.781996,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        },
+        {
+          "method": "TRELLIS + Blender",
+          "triangles": 147786,
+          "glb_sha256": "c9489589be59d8eca8f2f3d7cb1ebb77daa2ffab57ee2f451fc2a57b43aa58e0",
+          "file": "models/cyber_shadow/hybrid/cyber_shadow.glb",
+          "height_m": 2.8,
+          "frames": 48,
+          "renderer": "Blender4.5.17LTS / Cycles",
+          "rig": "Not provided",
+          "Godot_validation": "Not performed"
+        }
+      ],
+      "reference_source_sha256": "dba513e5dd944dd0964a63af41db149efef80995c2ef1044b672c39b3b01f3bc",
+      "reference_sha256": "3fe984b365494b46d6b87ba1732cb9be957a89edd5f128fa9afb04b147d54b70",
+      "reference_pixel_sha256": "988fafe4fc14cec19145b40d322d9fe858039dbc043a77c553a1d4d847272e57",
+      "reference_metadata": "Nonvisual metadata removed; pixels preserved"
+    }
+  ],
+  "caption_language": "English",
+  "language_overviews": [
+    "en",
+    "ru",
+    "fr",
+    "de",
+    "es"
+  ]
+}

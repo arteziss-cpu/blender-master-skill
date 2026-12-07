@@ -46,3 +46,15 @@ Keep separate technical_status, silhouette_status, appearance_status and user_ac
 For each high-impact defect save view, region, expected/observed property, severity and next test in visual_fidelity_report.json. Wrong primary contour blocks detailing; a WIP diagnostic save is still allowed.
 Repair one class (shape, material, light or camera), render identical views and compare accepted features. When repeated local parameter changes do not recover the contour, change construction method. Update the brief if the user changes the target.
 Store contract, camera settings, masks, comparisons, material audit and review with the run via feedback attachments; generated files are not automatically user-approved.
+
+## Detail obligations before blockout
+
+Before building a reference-driven asset, inspect all supplied detail crops and add a compact obligation ledger for design-critical and explicitly requested details. Do this before blockout so a correct silhouette cannot make forgotten finishing invisible. Build details after the main forms are stable; planning them early does not mean decorating a wrong shape.
+
+For each obligation retain: original view/crop, target part and coverage, feature scale/count/density/direction, relief versus pigment/emission role, chosen implementation (shaped geometry, decal or baked normal/roughness/color), export representation, and actual close-up/reimport evidence. Use statuses planned, implemented-unverified, verified, missing or uncertain. A shared red material does not fulfill a scale obligation; generic noise does not fulfill coherent scales, wood grain or branching fractures.
+
+For scales, check stagger/overlap, tangent orientation, density changes at face/joints, attachment and protrusion under grazing light. For wood inspect grain direction, seams and knots; for crystal inspect true facet shape and fracture/emitter footprint. Choose geometry for silhouette/parallax and baked maps for fine relief, keeping their distinct claims explicit.
+
+After remesh, smoothing, decimation, material replacement or atlas baking, re-check the ledger: those operations can erase relief or markings while leaving silhouette unchanged. Inspect matched beauty and close-up grazing-light views, and the reimported GLB with the maps/material channels actually used there. A file/node or a rendered preview alone is not evidence that the requested feature survived export.
+
+A missing design-critical or explicitly requested detail blocks a completed-reference-match claim. Delivering an explicitly labeled prototype for user review is allowed, with the omitted features named; do not silently reduce the agreed scope or substitute a resemblance percentage. Preview/publication holds continue to apply.

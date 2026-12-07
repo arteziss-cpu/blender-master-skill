@@ -39,6 +39,7 @@ For supplied references or rejected resemblance, load `references/reference-fide
 For gloss, wetness, complex layers, color, reflections or shadows, load `references/surface-reconstruction.md`.
 For direct contour-to-geometry construction, load `references/contour-reconstruction.md`; use
 `scripts/contour_reconstruction.py` and the Blender adapter `scripts/build_from_contours.py`.
+For symmetric characters and paired wings/limbs, follow the bilateral construction and verification gate in `references/organic-characters.md`; inspect both unobscured sides and verify reflected geometry, including generated bases.
 Additional routes (load only those needed):
 - Architecture/interiors → `references/architecture-assets.md`.
 - Complex organic surfaces, scales, plants, rocks/terrain → `references/advanced-organic-and-nature.md`.
@@ -52,6 +53,7 @@ landmarks, part counts, palette/material regions, highlights/shadows and asset-s
 Keep technical QA, silhouette evidence, material appearance and user acceptance as separate statuses.
 A successful build/export never promotes an unverified appearance to PASS.
 For layered colored details or accepted masses with rejected finishing, use the part-level appearance inventory in reference-fidelity.md. For luminous identity features, compare emitter footprint, emission and visible glow separately in surface-reconstruction.md.
+Before blockout, follow the detail-obligation ledger in reference-fidelity.md: inspect detail crops, plan implementation and export evidence, then verify required relief/markings after finishing and GLB reimport.
 For original design, author a visual contract with explicitly invented choices instead of pretending a reference exists.
 
 ## Phase 0 — Establish the execution route

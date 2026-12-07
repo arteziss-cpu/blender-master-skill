@@ -1,33 +1,69 @@
-# Character gallery
+# Reference, native Blender and TRELLIS + Blender
 
-Each comparison shows the owner's reference artwork, a model authored directly in Blender using the skill, and a TRELLIS-generated base refined with the skill. All model images are actual saved Blender renders.
+Six owner-reviewed examples, each with a reference and two actual 3D versions. The four new reference tests are chest, barrel, crystal and Rubin. Cyber Hero and Cyber Shadow are earlier saved models, presented with new camera orbits without appearance edits.
+
+## How to read the comparisons
+
+- Left: original artwork crop. Center: native Blender construction. Right: TRELLIS base refined in Blender.
+- Each GIF uses 48 actual camera poses around a reimported GLB, a full circle in 4 seconds. Every model is framed to fit its full orbit; framing is not a calibrated pixel-size/proportion benchmark.
+- Reference sheets are illustrated and their camera/projection differs from the render. No per-part deformation or image warping was used to conceal model differences.
+- TRELLIS received one isolated view, not a multiview reconstruction. Hidden surfaces are inferred. Other reference views informed review.
+- The new batch used 1.4.3 helper code and staged 1.4.5 guidance. Earlier character variants come from earlier development; this is not a controlled before/after benchmark of release 1.4.5.
+
+The owner reviewed the collection and authorized public presentation on 7 December 2026. That approval permits publishing these prototypes; it does not imply perfect likeness or engine certification.
+
+## Chest
+
+![Chest: reference, native Blender, TRELLIS plus Blender, actual 360-degree camera orbit](media/reviewed/chest_comparison_360.gif)
+
+Native wood grain and ornament are simplified. Hybrid lock edges remain lumpy with small unwanted holes and baked surface damage; lower rails and the ruby were rebuilt.
+
+[Full reference](media/reviewed/chest_reference.png) · [Still comparison](media/reviewed/chest_comparison.png) · [Downloads](downloads.md#chest)
+
+## Barrel
+
+![Barrel: reference, native Blender, TRELLIS plus Blender, actual 360-degree camera orbit](media/reviewed/barrel_comparison_360.gif)
+
+Both routes have exactly two hoops. Native grain/knots and rivets are regular; hybrid grain is blurred and the trimmed bottom edge is jagged.
+
+[Full reference](media/reviewed/barrel_reference.png) · [Still comparison](media/reviewed/barrel_comparison.png) · [Downloads](downloads.md#barrel)
+
+## Crystal
+
+![Crystal: reference, native Blender, TRELLIS plus Blender, actual 360-degree camera orbit](media/reviewed/crystal_comparison_360.gif)
+
+Native branching glow is a surface color/normal/emission effect, not internal fracture geometry. Hybrid facets remain dented/dark with baked highlights; moss is simplified in both.
+
+[Full reference](media/reviewed/crystal_reference.png) · [Still comparison](media/reviewed/crystal_comparison.png) · [Downloads](downloads.md#crystal)
+
+## Rubin dragon
+
+![Rubin dragon: reference, native Blender, TRELLIS plus Blender, actual 360-degree camera orbit](media/reviewed/rubin_comparison_360.gif)
+
+Both versions are volumetric with two wings. Native scale shields are dense and angular; hybrid coverage/attachment is uneven. The face, eyes, claws and some ornament differ from the sheet. Skin shields are real mesh detail, not just red pigment.
+
+[Full reference](media/reviewed/rubin_reference.png) · [Still comparison](media/reviewed/rubin_comparison.png) · [Downloads](downloads.md#rubin)
 
 ## Cyber Hero
 
-![Cyber Hero: reference, skill only, and TRELLIS plus skill](media/cyber_hero_comparison.jpg)
+![Cyber Hero: reference, native Blender, TRELLIS plus Blender, actual 360-degree camera orbit](media/reviewed/cyber_hero_comparison_360.gif)
 
-The native result uses authored meshes, sections and separate details. The hybrid finish restores face framing, eye size, color boundaries, headphone layers, clothing details and emissive symbols while preserving useful generated volumes.
+Earlier saved variants are shown without appearance edits. The hybrid has repaired face framing, eyes, nested neon details and clothing regions, with inferred surfaces still imperfect.
 
-The native example used skill 1.4.1; the later hybrid finish used 1.4.3 and received additional cleanup and detail passes. Cameras and studio presentation differ. This is a historical comparison, not an isolated test of generator quality.
-
-The reference sheet includes several views. The generator received a single front-three-quarter crop; the other views guided Blender review rather than multiview generation. Hair, clothing folds and shoes remain approximate.
+[Full reference](media/reviewed/cyber_hero_reference.png) · [Still comparison](media/reviewed/cyber_hero_comparison.png) · [Downloads](downloads.md#cyber-hero)
 
 ## Cyber Shadow
 
-![Cyber Shadow: reference, skill only, and TRELLIS plus skill](media/cyber_shadow_comparison.jpg)
+![Cyber Shadow: reference, native Blender, TRELLIS plus Blender, actual 360-degree camera orbit](media/reviewed/cyber_shadow_comparison_360.gif)
 
-These original A/B results both used skill 1.4.1. The two exported models were rendered at matching model height, camera and lighting. The reference illustration has an approximate drawn perspective.
+Earlier saved variants are shown without appearance edits. Hood/cape/leg shapes and learned markings differ; the hybrid retains noisy texture and topology.
 
-The TRELLIS route already includes local Blender material/marking repairs. It is not raw output. Generated textures, extra ornaments, cape details and lower-leg colors still differ from the reference. The native version has simpler, more controlled details but also differs in proportions and garment forms.
+[Full reference](media/reviewed/cyber_shadow_reference.png) · [Still comparison](media/reviewed/cyber_shadow_comparison.png) · [Downloads](downloads.md#cyber-shadow)
 
-The generated Shadow mesh retains documented topology defects after spatial welding; it is not certified as a closed solid or deformation-ready asset. Neither route has a tested rig, animation, LODs or target-engine validation.
+## Technical scope
 
-## Comparison scope
+The eight new exports were audited and reimported: no non-finite coordinates, zero-area mesh errors or missing textures remained in those checks. Native evaluated export copies passed closed-surface QA. Hybrid meshes retain open/nonmanifold topology; separate seam-weld diagnostics are not a certification of production topology. GLB splits vertices at UV/normal seams. Numerical QA does not judge artistic fidelity.
 
-The gallery illustrates two real workflows and their remaining limitations. It does not assign a numerical likeness score or claim that one method always produces a better result. Images use cropping, captions and uniform resizing only; no individual body part was deformed to improve the comparison.
+All examples are static prototypes. No rig, collision, LOD, mobile optimization or Godot runtime verification is provided. The remaining differences are kept visible rather than replaced with a percentage of resemblance.
 
-Character references are the project owner's personal artwork. The owner confirmed rights and authorized public display. This does not automatically grant the gallery images the project's MIT code license.
-
-No dragon source artwork is included in this gallery.
-
-[Technical evidence](evidence/results.json) · [Media provenance](media/README.md) · [Third-party notices](../THIRD_PARTY_NOTICES.md)
+[Machine-readable provenance and counts](media/reviewed/manifest.json) · [Download formats](downloads.md) · [Media rights](../THIRD_PARTY_NOTICES.md)
